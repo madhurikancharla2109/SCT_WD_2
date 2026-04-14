@@ -1,0 +1,70 @@
+body {
+    margin: 0;
+    height: 100vh;
+    font-family: 'Poppins', sans-serif;
+
+    background: linear-gradient(135deg, #243b6b, #2f5597, #3a6edc);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* 🔥 Bigger Card */
+.container {
+    background: rgba(255, 255, 255, 0.08);
+    padding: 50px;            /* increased */
+    border-radius: 18px;
+    text-align: center;
+    width: 400px;             /* increased */
+
+    backdrop-filter: blur(10px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.4);
+    color: #fff;
+}
+
+/* Title */
+h1 {
+    font-size: 26px;          /* increased */
+    margin-bottom: 15px;
+}
+
+/* 🔥 Bigger Time */
+#display {
+    font-size: 50px;          /* increased */
+    margin: 25px 0;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+/* 🔥 Bigger Buttons */
+button {
+    padding: 10px 16px;       /* increased */
+    margin: 8px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;          /* increased */
+    cursor: pointer;
+    background: #e5e7eb;
+    color: #333;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #cbd5f5;
+}
+
+/* Lap list */
+#laps {
+    margin-top: 15px;
+    max-height: 150px;
+    overflow-y: auto;
+    text-align: left;
+}
+
+#laps li {
+    padding: 8px;
+    margin: 6px 0;
+    border-radius: 6px;
+    background: rgba(255,255,255,0.15);
+    font-size: 14px;
+}
